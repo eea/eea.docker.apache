@@ -1,4 +1,4 @@
-FROM httpd:2.4.69-alpine
+FROM httpd:2.4.72-alpine
 
 LABEL maintainer="EEA: IDM2 A-Team <eea-edw-a-team-alerts@googlegroups.com>"
 
@@ -34,4 +34,5 @@ RUN  sed -i '/LogFormat.*common/a \    LogFormat \"%{X-Forwarded-For}i %l %u %t 
  &&  sed -i "$( grep -n CustomLog.*common /usr/local/apache2/conf/httpd.conf | cut -d: -f1)s/common/proxy env=forwarded/" /usr/local/apache2/conf/httpd.conf 
 
 ENTRYPOINT ["/docker-entrypoint.sh"]
+# Required: setting ENTRYPOINT resets the CMD inherited from the httpd image
 CMD ["httpd-foreground"]

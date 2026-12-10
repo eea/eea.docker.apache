@@ -9,10 +9,10 @@ your non-related EEA projects.
 
 ### Supported tags and respective Dockerfile links
 
- - `:latest` [*Dockerfile*](https://github.com/eea/eea.docker.apache/blob/master/Dockerfile) - Alpine: **3.24**, Apache: **2.4.69**
+ - `:latest` [*Dockerfile*](https://github.com/eea/eea.docker.apache/blob/master/Dockerfile) - Alpine: **3.24**, Apache: **2.4.72**
 
 ### Stable and immutable tags
-  - `:2.4-3.5` [*Dockerfile*](https://github.com/eea/eea.docker.apache/tree/2.4-3.5/Dockerfile) - Alpine: **3.24** Apache: **2.4.69**
+  - `:2.4-3.6` [*Dockerfile*](https://github.com/eea/eea.docker.apache/tree/2.4-3.6/Dockerfile) - Alpine: **3.24** Apache: **2.4.72**
   - `:2.4-3.4` [*Dockerfile*](https://github.com/eea/eea.docker.apache/tree/2.4-3.4/Dockerfile) - Alpine: **3.19** Apache: **2.4.63**
 
 See [older versions](https://github.com/eea/eea.docker.apache/releases)

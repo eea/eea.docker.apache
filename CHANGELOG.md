@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 (2.4-3.6)
+
+- Upgrade to Apache 2.4.72
+
 ## 2026-10-27 (2.4-3.5)
 
 - Upgrade to Apache 2.4.69 on Alpine 3.24; the image is now built `FROM httpd:2.4.69-alpine` instead of compiling Apache
